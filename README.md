@@ -36,7 +36,7 @@ during my first year of B.Tech Civil Engineering at MANIT Bhopal.
 - Loss: Sparse Categorical Crossentropy
 
 ## 📈 Results
-- Test Accuracy: 99%+
+- Test Accuracy: 97.89%
 - Trained on 60,000 images
 - Evaluated on 10,000 unseen images
 
